@@ -1,6 +1,6 @@
 cask "setradio" do
-  version "0.1.0"
-  sha256 "865b207eae49c241d3bf7d29ef6635247d781549ba54e83b51d0563dad3f62e0"
+  version "0.2.0"
+  sha256 "a2aca3a5458a9de617e30eb389bcb63e0ce086044a6cd08666df5cf447330925"
 
   url "https://github.com/pascalwhoop/setradio/releases/download/v#{version}/SetRadio-#{version}.zip"
   name "SetRadio"
