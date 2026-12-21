@@ -1,6 +1,6 @@
 cask "setradio" do
-  version "0.2.1"
-  sha256 "abc66f267e39bad0df4ef1359312b9fd8232cd9d01de2c13050ed3b0287f2f11"
+  version "0.2.2"
+  sha256 "206b115843e325d476b480cabbc861b4bdb22a1194196b99e9cc1080ae717ce5"
 
   url "https://github.com/pascalwhoop/setradio/releases/download/v#{version}/SetRadio-#{version}.zip"
   name "SetRadio"
@@ -13,7 +13,7 @@ cask "setradio" do
   end
 
   depends_on formula: ["yt-dlp", "ffmpeg", "deno"]
-  depends_on macos: :sonoma
+  depends_on macos: :ventura
 
   app "SetRadio.app"
   binary "#{appdir}/SetRadio.app/Contents/MacOS/SetRadio", target: "setradio"
